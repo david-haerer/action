@@ -1,9 +1,0 @@
-name: Action
-description: Action
-runs:
-  using: composite
-  steps:
-    - shell: bash
-      run: echo ${{ vars.FOO }}
-    - shell: bash
-      run: echo ${{ secrets.SECRET }}

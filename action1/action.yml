@@ -1,0 +1,9 @@
+name: Action
+description: Action
+runs:
+  using: composite
+  steps:
+    - uses: david-haerer/action/action1@main
+      with:
+        foo: ${{ vars.FOO }}
+        secret: ${{ secrets.SECRET }}

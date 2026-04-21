@@ -1,0 +1,15 @@
+name: Action
+description: Action
+
+inputs:
+  foo:
+    description: foo
+  secret:
+    description: secret
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: echo ${{ inputs.FOO }}
+    - shell: bash
+      run: echo ${{ inputs.SECRET }}
